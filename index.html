@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV Interview Question Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#1e3a8a',
+              'brand-secondary': '#3b82f6',
+              'brand-light': '#dbeafe',
+              'brand-dark': '#1e293b',
+              'brand-text': '#f8fafc',
+              'brand-muted': '#94a3b8',
+            },
+            animation: {
+              'spin-slow': 'spin 3s linear infinite',
+              'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @media print {
+        .no-print {
+          display: none !important;
+        }
+        body {
+          background-color: #ffffff !important;
+          color: #000000 !important;
+        }
+        main {
+          display: block !important;
+          padding: 0 !important;
+          gap: 0 !important;
+        }
+        .print-area {
+          box-shadow: none !important;
+          border: none !important;
+          background-color: #ffffff !important;
+          padding: 1rem !important;
+        }
+        .print-area * {
+          color: #000000 !important;
+          background-color: transparent !important;
+          border-color: #dddddd !important;
+        }
+        .print-area section {
+          page-break-inside: avoid;
+        }
+        .print-area section h2 {
+           page-break-after: avoid;
+           page-break-before: auto;
+        }
+        .print-area section:first-of-type {
+           page-break-before: avoid;
+        }
+        .print-area details {
+          page-break-inside: avoid;
+        }
+        /* Hide the interactive "View Answer" summary in the PDF */
+        .print-area details > summary {
+          display: none;
+        }
+        /* Ensure the answer content inside <details> is always visible when printing */
+        .print-area details > div {
+          display: block !important;
+        }
+        /* Add a clear "Answer:" prefix to the answer content itself for clarity */
+        .print-area details > div::before {
+          content: "Answer:";
+          font-weight: bold;
+          color: #000000 !important;
+          display: block;
+          margin-bottom: 0.25rem;
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-dark text-brand-text">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

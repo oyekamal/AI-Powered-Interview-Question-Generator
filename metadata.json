@@ -1,0 +1,5 @@
+{
+  "name": "CV Interview Question Generator",
+  "description": "Upload a candidate's CV and provide an evaluation framework to generate custom, targeted interview questions. This app helps assess technical and behavioral traits by personalizing interviews based on the candidate's actual experience.",
+  "requestFramePermissions": []
+}
